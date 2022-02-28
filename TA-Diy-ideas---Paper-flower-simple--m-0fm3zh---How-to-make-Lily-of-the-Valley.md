@@ -1,0 +1,8 @@
+# TA Diy ideas - Paper flower simple /m/0fm3zh - How to make Lily of the Valley
+
+I love a simple-looked flower for my decoration. With that in mind, I immediately fell in love with lily of the valley at the first sight. Not only does it have the look of simplicity but also the purity in its white color. The only problem is that it is a perennial flower which only blooms in May. but I have a solution. I made lily of the valley from crepe paper. you can find the video of how I made this crepe paper lily of the valley via this link: [https://youtu.be/TfiarESfSto](https://youtu.be/TfiarESfSto) 
+
+![paper flower](https://trello.com/1/cards/621c3ca56b6df3104370280e/attachments/621c3cd65a7b1d361e725f00/previews/621c3cd75a7b1d361e725f14/download/Paper_flower__How_to_make_Lily_of_the_Valley_paper_flowers__TA_Diy_Ideas_%285%29.jpg)
+
+Lily of the valley, Lillium convallium, Convallaria majalis ,May lily, May bells, Our Lady's tears, or Mary's tears are all the name of this adorable flower. With this tutorial video, TA Diy ideas will show you simple and easy way of how to make this lovely lily of the valley with crepe paper. If you love flowers and paper crafts, you will surely love to make this flower. you will like this flower more when you understand the language of flower. Do you know that Lily of the valley has the meaning of 'the return of happiness', humility, purity, and the symbol for the return of Christ? It even the flower of choice for bridal which goes well with the white color of wedding. Subscribe to my channel if you love the content. I often have new videos within 1 or 2 weeks. Hit notification button to watch my new videos. Don't forget to give me Like, it really encourages me to make better and better content.
+***
